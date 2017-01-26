@@ -10,7 +10,7 @@ cd Adafruit-Motor-HAT-Python-Library
 sudo python setup.py install
 cd ~
 cd Fox
-sudo python fox.py
+python fox.py
 ```
 You can use W A S D to drive the tank. the keys 1 until 5 are different speeds. the keys R T Y are to change the speed at which the tank turns.
 
