@@ -1,7 +1,4 @@
-Welcome to the Fox wiki!
-
-the code is very simple but it works so there is no reason to overcomplicate it. 
-in order to get the files for the motorcontroller you need to do the following commands. 
+In order to get the files for the motorcontroller you need to do the following commands. 
 i got these from the Adafruit tutorial and added the commands to use my code
 
 sudo apt-get update
